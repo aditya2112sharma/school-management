@@ -1,0 +1,661 @@
+{
+  "info": {
+    "_postman_id": "2c032371-e3c8-43b5-8086-ea7cfab58bc8",
+    "name": "School Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54124926",
+    "_collection_link": "https://go.postman.co/collection/54124926-2c032371-e3c8-43b5-8086-ea7cfab58bc8?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Delhi Public School\",\r\n  \"address\": \"Mathura Road, New Delhi, Delhi 110003\",\r\n  \"latitude\": 28.5672,\r\n  \"longitude\": 77.2100\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8000/api/addSchool",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addSchool"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Delhi Public School\",\r\n  \"address\": \"Mathura Road, New Delhi, Delhi 110003\",\r\n  \"latitude\": 28.5672,\r\n  \"longitude\": 77.2100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8000/api/addSchool",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "addSchool"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "48"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"30-bqwQu1SOgkfXRDtCJGUtRRTbGRs\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 18 Apr 2026 10:05:55 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"School is added to db\",\n    \"schoolId\": 4\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"address\": \"xyz\",\r\n  \"latitude\": 28.5672,\r\n  \"longitude\": 77.2100\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8000/api/addSchool",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addSchool"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"address\": \"xyz\",\r\n  \"latitude\": 28.5672,\r\n  \"longitude\": 77.2100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8000/api/addSchool",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "addSchool"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "52"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"34-eHT4rYwAVJgZa9y8Pec7Azk1VdY\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 18 Apr 2026 10:08:40 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"name and address is empty or not given\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Kendriya Vidyalaya No.1\",\r\n  \"address\": \"Cantonment Road, Lucknow, UP 226002\",\r\n  \"latitude\": 26.8467,\r\n  \"longitude\": 80.9462\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8000/api/addSchool",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addSchool"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Kendriya Vidyalaya No.1\",\r\n  \"address\": \"Cantonment Road, Lucknow, UP 226002\",\r\n  \"latitude\": 26.8467,\r\n  \"longitude\": 80.9462\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8000/api/addSchool",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "addSchool"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "48"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"30-Kw5UB35gW72gJMNt0BSvNvOF+mk\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 18 Apr 2026 10:10:24 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"School is added to db\",\n    \"schoolId\": 5\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ryan International School\",\r\n  \"address\": \"Sector 31, Gurugram, Haryana 122001\",\r\n  \"latitude\": 28.4595,\r\n  \"longitude\": 77.0266\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8000/api/addSchool",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addSchool"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Ryan International School\",\r\n  \"address\": \"Sector 31, Gurugram, Haryana 122001\",\r\n  \"latitude\": 28.4595,\r\n  \"longitude\": 77.0266\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8000/api/addSchool",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "addSchool"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "48"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"30-cqEib0htlsasmRw68anQO0Nx/C8\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 18 Apr 2026 10:11:11 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"School is added to db\",\n    \"schoolId\": 6\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8000/api/listSchools?latitude=28.6139&longitude=77.2090",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "28.6139"
+            },
+            {
+              "key": "longitude",
+              "value": "77.2090"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8000/api/listSchools?latitude=28.6139&longitude=77.2090",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "listSchools"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "28.6139"
+                },
+                {
+                  "key": "longitude",
+                  "value": "77.2090"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "838"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"346-FJRW2vHr5OIgdM2LbN1ouOP0L4o\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 18 Apr 2026 10:15:58 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": 2,\n        \"name\": \"Delhi Public School\",\n        \"address\": \"Mathura Road, New Delhi\",\n        \"latitude\": 28.5672,\n        \"longitude\": 77.21,\n        \"dist\": 5.193720878319267\n    },\n    {\n        \"id\": 4,\n        \"name\": \"Delhi Public School\",\n        \"address\": \"Mathura Road, New Delhi, Delhi 110003\",\n        \"latitude\": 28.5672,\n        \"longitude\": 77.21,\n        \"dist\": 5.193720878319267\n    },\n    {\n        \"id\": 6,\n        \"name\": \"Ryan International School\",\n        \"address\": \"Sector 31, Gurugram, Haryana 122001\",\n        \"latitude\": 28.4595,\n        \"longitude\": 77.0266,\n        \"dist\": 24.743390008164184\n    },\n    {\n        \"id\": 3,\n        \"name\": \"Kendriya Vidyalaya\",\n        \"address\": \"Cantonment Road, Lucknow\",\n        \"latitude\": 26.8467,\n        \"longitude\": 80.9462,\n        \"dist\": 416.99224292602116\n    },\n    {\n        \"id\": 5,\n        \"name\": \"Kendriya Vidyalaya No.1\",\n        \"address\": \"Cantonment Road, Lucknow, UP 226002\",\n        \"latitude\": 26.8467,\n        \"longitude\": 80.9462,\n        \"dist\": 416.99224292602116\n    },\n    {\n        \"id\": 1,\n        \"name\": \"cps\",\n        \"address\": \"sadabad\",\n        \"latitude\": 9494,\n        \"longitude\": 3343,\n        \"dist\": 11320.16741306813\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ryan International School\",\r\n  \"address\": \"Sector 31, Gurugram, Haryana 122001\",\r\n  \"latitude\": 28.4595,\r\n  \"longitude\": 77.0266\r\n}"
+        },
+        "url": {
+          "raw": "localhost:8000/api/listSchools?latitude=26.8467&longitude=80.9462",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "26.8467",
+              "type": "text"
+            },
+            {
+              "key": "longitude",
+              "value": "80.9462",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Ryan International School\",\r\n  \"address\": \"Sector 31, Gurugram, Haryana 122001\",\r\n  \"latitude\": 28.4595,\r\n  \"longitude\": 77.0266\r\n}"
+            },
+            "url": {
+              "raw": "localhost:8000/api/listSchools?latitude=26.8467&longitude=80.9462",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "listSchools"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "26.8467"
+                },
+                {
+                  "key": "longitude",
+                  "value": "80.9462"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "806"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"326-A++CDM5i8Skhltfofj4iJEBaW/8\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 18 Apr 2026 10:16:54 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": 3,\n        \"name\": \"Kendriya Vidyalaya\",\n        \"address\": \"Cantonment Road, Lucknow\",\n        \"latitude\": 26.8467,\n        \"longitude\": 80.9462,\n        \"dist\": 0\n    },\n    {\n        \"id\": 5,\n        \"name\": \"Kendriya Vidyalaya No.1\",\n        \"address\": \"Cantonment Road, Lucknow, UP 226002\",\n        \"latitude\": 26.8467,\n        \"longitude\": 80.9462,\n        \"dist\": 0\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Delhi Public School\",\n        \"address\": \"Mathura Road, New Delhi\",\n        \"latitude\": 28.5672,\n        \"longitude\": 77.21,\n        \"dist\": 414.55431286578494\n    },\n    {\n        \"id\": 4,\n        \"name\": \"Delhi Public School\",\n        \"address\": \"Mathura Road, New Delhi, Delhi 110003\",\n        \"latitude\": 28.5672,\n        \"longitude\": 77.21,\n        \"dist\": 414.55431286578494\n    },\n    {\n        \"id\": 6,\n        \"name\": \"Ryan International School\",\n        \"address\": \"Sector 31, Gurugram, Haryana 122001\",\n        \"latitude\": 28.4595,\n        \"longitude\": 77.0266,\n        \"dist\": 425.6399423698614\n    },\n    {\n        \"id\": 1,\n        \"name\": \"cps\",\n        \"address\": \"sadabad\",\n        \"latitude\": 9494,\n        \"longitude\": 3343,\n        \"dist\": 11614.609769229395\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8000/api/listSchools?latitude=28.6139",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "28.6139",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8000/api/listSchools?latitude=28.6139",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "listSchools"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "28.6139",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "45"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"2d-s+OGExz9pEW4Zj9OyaE0lWHUP3E\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 18 Apr 2026 10:17:42 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Latitude and longitude required\"\n}"
+        }
+      ]
+    }
+  ]
+}
