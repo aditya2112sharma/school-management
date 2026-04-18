@@ -8,7 +8,7 @@
   },
   "item": [
     {
-      "name": "New Request",
+      "name": "add school",
       "request": {
         "method": "POST",
         "header": [],
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "name": "New Request",
+      "name": "add school with incorrect body",
       "request": {
         "method": "POST",
         "header": [],
@@ -190,7 +190,7 @@
       ]
     },
     {
-      "name": "New Request",
+      "name": "add school",
       "request": {
         "method": "POST",
         "header": [],
@@ -281,7 +281,7 @@
       ]
     },
     {
-      "name": "New Request",
+      "name": "add school",
       "request": {
         "method": "POST",
         "header": [],
@@ -372,7 +372,7 @@
       ]
     },
     {
-      "name": "New Request",
+      "name": "List School",
       "request": {
         "method": "GET",
         "header": [],
@@ -465,7 +465,7 @@
       ]
     },
     {
-      "name": "New Request",
+      "name": "List School",
       "protocolProfileBehavior": {
         "disableBodyPruning": true
       },
@@ -571,7 +571,7 @@
       ]
     },
     {
-      "name": "New Request",
+      "name": "List School with incorrect Query",
       "request": {
         "method": "GET",
         "header": [],
